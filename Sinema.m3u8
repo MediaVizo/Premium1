@@ -1,13 +1,10 @@
 #EXTM3U
 
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/06/16/CIcPbW.png",22. Yansıma Sinema
-https://183.giatvcdn.com/ssh101/ssh101/ysmtv/playlist.m3u8
+https://cdn4.yayin.com.tr/ysmtv/video.m3u8
 
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/07/31/E8PBuZ.png",23. Yansıma Nostalji
-https://catcast.ismailturret.workers.dev/54233.m3u8
-
-#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/06/29/CamBAc.png",24. Flux TV
-https://a8.radyotelekom.com.tr:3232/stream/play.m3u8
+http://45.88.139.156/d/live/out.m3u8
 
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/26/Exew5j.png",25. SDM Sinema
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
@@ -17,6 +14,21 @@ https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/chunks.m
 
 #EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/08/26/ExekuI.png",27. İşviçre TV
 https://i41.ozelip.com:3269/hybrid/play.m3u8
+
+#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/07/EAlZv3.png",28. FilmBox Comedy
+https://stream41.radyotelekom.com.tr/stream/m3u8/41a18119492519060112c153e7949af9/41a18119492519060112c153e7949af9.m3u8
+
+#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/07/EAlm77.png",29. FilmBox Festival
+https://webtvstream.bhtelecom.ba/hls9/filmbox_arthouse_1200.m3u8
+
+#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/07/EAlS6Q.png",30. FilmBox Emotion
+https://webtvstream.bhtelecom.ba/hls7/filmbox_extra_1200.m3u8
+
+#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/07/EAldvI.png",31. FilmBox Love & Crime
+https://webtvstream.bhtelecom.ba/hls7/filmbox_stars_1200.m3u8
+
+#EXTINF:-1 group-title="Film & Dizi" tvg-logo="https://resmim.net/cdn/2026/09/07/EAlDpH.png",32. FilmBox Hits
+https://webtvstream.bhtelecom.ba/hls7/filmbox_premium_1200.m3u8
 
 
 
